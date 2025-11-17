@@ -1,0 +1,451 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "X:\\4KURS\\ProgramModuli\\MyAvaloniaApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C07D1E7B-F083-4E48-82C6-9E3C777B8F78}|MyAvaloniaApp\\MyAvaloniaApp.csproj|x:\\4kurs\\programmoduli\\myavaloniaapp\\myavaloniaapp\\viewmodels\\mainscreenviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C07D1E7B-F083-4E48-82C6-9E3C777B8F78}|MyAvaloniaApp\\MyAvaloniaApp.csproj|solutionrelative:myavaloniaapp\\viewmodels\\mainscreenviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C07D1E7B-F083-4E48-82C6-9E3C777B8F78}|MyAvaloniaApp\\MyAvaloniaApp.csproj|x:\\4kurs\\programmoduli\\myavaloniaapp\\myavaloniaapp\\views\\mainscreenview.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}",
+      "RelativeMoniker": "D:0:0:{C07D1E7B-F083-4E48-82C6-9E3C777B8F78}|MyAvaloniaApp\\MyAvaloniaApp.csproj|solutionrelative:myavaloniaapp\\views\\mainscreenview.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C07D1E7B-F083-4E48-82C6-9E3C777B8F78}|MyAvaloniaApp\\MyAvaloniaApp.csproj|x:\\4kurs\\programmoduli\\myavaloniaapp\\myavaloniaapp\\models\\karmanovcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C07D1E7B-F083-4E48-82C6-9E3C777B8F78}|MyAvaloniaApp\\MyAvaloniaApp.csproj|solutionrelative:myavaloniaapp\\models\\karmanovcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C07D1E7B-F083-4E48-82C6-9E3C777B8F78}|MyAvaloniaApp\\MyAvaloniaApp.csproj|x:\\4kurs\\programmoduli\\myavaloniaapp\\myavaloniaapp\\views\\authview.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}",
+      "RelativeMoniker": "D:0:0:{C07D1E7B-F083-4E48-82C6-9E3C777B8F78}|MyAvaloniaApp\\MyAvaloniaApp.csproj|solutionrelative:myavaloniaapp\\views\\authview.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C07D1E7B-F083-4E48-82C6-9E3C777B8F78}|MyAvaloniaApp\\MyAvaloniaApp.csproj|x:\\4kurs\\programmoduli\\myavaloniaapp\\myavaloniaapp\\views\\artistview.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}",
+      "RelativeMoniker": "D:0:0:{C07D1E7B-F083-4E48-82C6-9E3C777B8F78}|MyAvaloniaApp\\MyAvaloniaApp.csproj|solutionrelative:myavaloniaapp\\views\\artistview.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C07D1E7B-F083-4E48-82C6-9E3C777B8F78}|MyAvaloniaApp\\MyAvaloniaApp.csproj|x:\\4kurs\\programmoduli\\myavaloniaapp\\myavaloniaapp\\viewmodels\\artistviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C07D1E7B-F083-4E48-82C6-9E3C777B8F78}|MyAvaloniaApp\\MyAvaloniaApp.csproj|solutionrelative:myavaloniaapp\\viewmodels\\artistviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C07D1E7B-F083-4E48-82C6-9E3C777B8F78}|MyAvaloniaApp\\MyAvaloniaApp.csproj|x:\\4kurs\\programmoduli\\myavaloniaapp\\myavaloniaapp\\models\\record.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C07D1E7B-F083-4E48-82C6-9E3C777B8F78}|MyAvaloniaApp\\MyAvaloniaApp.csproj|solutionrelative:myavaloniaapp\\models\\record.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C07D1E7B-F083-4E48-82C6-9E3C777B8F78}|MyAvaloniaApp\\MyAvaloniaApp.csproj|x:\\4kurs\\programmoduli\\myavaloniaapp\\myavaloniaapp\\viewmodels\\authviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C07D1E7B-F083-4E48-82C6-9E3C777B8F78}|MyAvaloniaApp\\MyAvaloniaApp.csproj|solutionrelative:myavaloniaapp\\viewmodels\\authviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C07D1E7B-F083-4E48-82C6-9E3C777B8F78}|MyAvaloniaApp\\MyAvaloniaApp.csproj|x:\\4kurs\\programmoduli\\myavaloniaapp\\myavaloniaapp\\views\\artistview.axaml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{C07D1E7B-F083-4E48-82C6-9E3C777B8F78}|MyAvaloniaApp\\MyAvaloniaApp.csproj|solutionrelative:myavaloniaapp\\views\\artistview.axaml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C07D1E7B-F083-4E48-82C6-9E3C777B8F78}|MyAvaloniaApp\\MyAvaloniaApp.csproj|x:\\4kurs\\programmoduli\\myavaloniaapp\\myavaloniaapp\\models\\artist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C07D1E7B-F083-4E48-82C6-9E3C777B8F78}|MyAvaloniaApp\\MyAvaloniaApp.csproj|solutionrelative:myavaloniaapp\\models\\artist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C07D1E7B-F083-4E48-82C6-9E3C777B8F78}|MyAvaloniaApp\\MyAvaloniaApp.csproj|x:\\4kurs\\programmoduli\\myavaloniaapp\\myavaloniaapp\\models\\recordcost.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C07D1E7B-F083-4E48-82C6-9E3C777B8F78}|MyAvaloniaApp\\MyAvaloniaApp.csproj|solutionrelative:myavaloniaapp\\models\\recordcost.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C07D1E7B-F083-4E48-82C6-9E3C777B8F78}|MyAvaloniaApp\\MyAvaloniaApp.csproj|x:\\4kurs\\programmoduli\\myavaloniaapp\\myavaloniaapp\\viewmodels\\mainwindowviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C07D1E7B-F083-4E48-82C6-9E3C777B8F78}|MyAvaloniaApp\\MyAvaloniaApp.csproj|solutionrelative:myavaloniaapp\\viewmodels\\mainwindowviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C07D1E7B-F083-4E48-82C6-9E3C777B8F78}|MyAvaloniaApp\\MyAvaloniaApp.csproj|x:\\4kurs\\programmoduli\\myavaloniaapp\\myavaloniaapp\\views\\artistview.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C07D1E7B-F083-4E48-82C6-9E3C777B8F78}|MyAvaloniaApp\\MyAvaloniaApp.csproj|solutionrelative:myavaloniaapp\\views\\artistview.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C07D1E7B-F083-4E48-82C6-9E3C777B8F78}|MyAvaloniaApp\\MyAvaloniaApp.csproj|x:\\4kurs\\programmoduli\\myavaloniaapp\\myavaloniaapp\\views\\registerview.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}",
+      "RelativeMoniker": "D:0:0:{C07D1E7B-F083-4E48-82C6-9E3C777B8F78}|MyAvaloniaApp\\MyAvaloniaApp.csproj|solutionrelative:myavaloniaapp\\views\\registerview.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C07D1E7B-F083-4E48-82C6-9E3C777B8F78}|MyAvaloniaApp\\MyAvaloniaApp.csproj|x:\\4kurs\\programmoduli\\myavaloniaapp\\myavaloniaapp\\views\\registerview.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C07D1E7B-F083-4E48-82C6-9E3C777B8F78}|MyAvaloniaApp\\MyAvaloniaApp.csproj|solutionrelative:myavaloniaapp\\views\\registerview.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C07D1E7B-F083-4E48-82C6-9E3C777B8F78}|MyAvaloniaApp\\MyAvaloniaApp.csproj|x:\\4kurs\\programmoduli\\myavaloniaapp\\myavaloniaapp\\viewmodels\\registerviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C07D1E7B-F083-4E48-82C6-9E3C777B8F78}|MyAvaloniaApp\\MyAvaloniaApp.csproj|solutionrelative:myavaloniaapp\\viewmodels\\registerviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C07D1E7B-F083-4E48-82C6-9E3C777B8F78}|MyAvaloniaApp\\MyAvaloniaApp.csproj|x:\\4kurs\\programmoduli\\myavaloniaapp\\myavaloniaapp\\views\\authview.axaml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{C07D1E7B-F083-4E48-82C6-9E3C777B8F78}|MyAvaloniaApp\\MyAvaloniaApp.csproj|solutionrelative:myavaloniaapp\\views\\authview.axaml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C07D1E7B-F083-4E48-82C6-9E3C777B8F78}|MyAvaloniaApp\\MyAvaloniaApp.csproj|x:\\4kurs\\programmoduli\\myavaloniaapp\\myavaloniaapp\\viewmodels\\viewmodelbase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C07D1E7B-F083-4E48-82C6-9E3C777B8F78}|MyAvaloniaApp\\MyAvaloniaApp.csproj|solutionrelative:myavaloniaapp\\viewmodels\\viewmodelbase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C07D1E7B-F083-4E48-82C6-9E3C777B8F78}|MyAvaloniaApp\\MyAvaloniaApp.csproj|x:\\4kurs\\programmoduli\\myavaloniaapp\\myavaloniaapp\\views\\mainscreenview.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C07D1E7B-F083-4E48-82C6-9E3C777B8F78}|MyAvaloniaApp\\MyAvaloniaApp.csproj|solutionrelative:myavaloniaapp\\views\\mainscreenview.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C07D1E7B-F083-4E48-82C6-9E3C777B8F78}|MyAvaloniaApp\\MyAvaloniaApp.csproj|x:\\4kurs\\programmoduli\\myavaloniaapp\\myavaloniaapp\\models\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C07D1E7B-F083-4E48-82C6-9E3C777B8F78}|MyAvaloniaApp\\MyAvaloniaApp.csproj|solutionrelative:myavaloniaapp\\models\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C07D1E7B-F083-4E48-82C6-9E3C777B8F78}|MyAvaloniaApp\\MyAvaloniaApp.csproj|x:\\4kurs\\programmoduli\\myavaloniaapp\\myavaloniaapp\\models\\customercontactinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C07D1E7B-F083-4E48-82C6-9E3C777B8F78}|MyAvaloniaApp\\MyAvaloniaApp.csproj|solutionrelative:myavaloniaapp\\models\\customercontactinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C07D1E7B-F083-4E48-82C6-9E3C777B8F78}|MyAvaloniaApp\\MyAvaloniaApp.csproj|x:\\4kurs\\programmoduli\\myavaloniaapp\\myavaloniaapp\\views\\mainwindow.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}",
+      "RelativeMoniker": "D:0:0:{C07D1E7B-F083-4E48-82C6-9E3C777B8F78}|MyAvaloniaApp\\MyAvaloniaApp.csproj|solutionrelative:myavaloniaapp\\views\\mainwindow.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C07D1E7B-F083-4E48-82C6-9E3C777B8F78}|MyAvaloniaApp\\MyAvaloniaApp.csproj|x:\\4kurs\\programmoduli\\myavaloniaapp\\myavaloniaapp\\customcontrol\\listcontrol.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C07D1E7B-F083-4E48-82C6-9E3C777B8F78}|MyAvaloniaApp\\MyAvaloniaApp.csproj|solutionrelative:myavaloniaapp\\customcontrol\\listcontrol.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C07D1E7B-F083-4E48-82C6-9E3C777B8F78}|MyAvaloniaApp\\MyAvaloniaApp.csproj|x:\\4kurs\\programmoduli\\myavaloniaapp\\myavaloniaapp\\customcontrol\\listcontrol.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}",
+      "RelativeMoniker": "D:0:0:{C07D1E7B-F083-4E48-82C6-9E3C777B8F78}|MyAvaloniaApp\\MyAvaloniaApp.csproj|solutionrelative:myavaloniaapp\\customcontrol\\listcontrol.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C07D1E7B-F083-4E48-82C6-9E3C777B8F78}|MyAvaloniaApp\\MyAvaloniaApp.csproj|x:\\4kurs\\programmoduli\\myavaloniaapp\\myavaloniaapp\\app.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}",
+      "RelativeMoniker": "D:0:0:{C07D1E7B-F083-4E48-82C6-9E3C777B8F78}|MyAvaloniaApp\\MyAvaloniaApp.csproj|solutionrelative:myavaloniaapp\\app.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C07D1E7B-F083-4E48-82C6-9E3C777B8F78}|MyAvaloniaApp\\MyAvaloniaApp.csproj|x:\\4kurs\\programmoduli\\myavaloniaapp\\myavaloniaapp\\viewlocator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C07D1E7B-F083-4E48-82C6-9E3C777B8F78}|MyAvaloniaApp\\MyAvaloniaApp.csproj|solutionrelative:myavaloniaapp\\viewlocator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C07D1E7B-F083-4E48-82C6-9E3C777B8F78}|MyAvaloniaApp\\MyAvaloniaApp.csproj|x:\\4kurs\\programmoduli\\myavaloniaapp\\myavaloniaapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C07D1E7B-F083-4E48-82C6-9E3C777B8F78}|MyAvaloniaApp\\MyAvaloniaApp.csproj|solutionrelative:myavaloniaapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 13,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Record.cs",
+              "DocumentMoniker": "X:\\4KURS\\ProgramModuli\\MyAvaloniaApp\\MyAvaloniaApp\\Models\\Record.cs",
+              "RelativeDocumentMoniker": "MyAvaloniaApp\\Models\\Record.cs",
+              "ToolTip": "X:\\4KURS\\ProgramModuli\\MyAvaloniaApp\\MyAvaloniaApp\\Models\\Record.cs",
+              "RelativeToolTip": "MyAvaloniaApp\\Models\\Record.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-10T09:22:40.883Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ArtistView.axaml",
+              "DocumentMoniker": "X:\\4KURS\\ProgramModuli\\MyAvaloniaApp\\MyAvaloniaApp\\Views\\ArtistView.axaml",
+              "RelativeDocumentMoniker": "MyAvaloniaApp\\Views\\ArtistView.axaml",
+              "ToolTip": "X:\\4KURS\\ProgramModuli\\MyAvaloniaApp\\MyAvaloniaApp\\Views\\ArtistView.axaml",
+              "RelativeToolTip": "MyAvaloniaApp\\Views\\ArtistView.axaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGAAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-30T08:56:05.874Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "RecordCost.cs",
+              "DocumentMoniker": "X:\\4KURS\\ProgramModuli\\MyAvaloniaApp\\MyAvaloniaApp\\Models\\RecordCost.cs",
+              "RelativeDocumentMoniker": "MyAvaloniaApp\\Models\\RecordCost.cs",
+              "ToolTip": "X:\\4KURS\\ProgramModuli\\MyAvaloniaApp\\MyAvaloniaApp\\Models\\RecordCost.cs",
+              "RelativeToolTip": "MyAvaloniaApp\\Models\\RecordCost.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T10:16:16.605Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "RegisterViewModel.cs",
+              "DocumentMoniker": "X:\\4KURS\\ProgramModuli\\MyAvaloniaApp\\MyAvaloniaApp\\ViewModels\\RegisterViewModel.cs",
+              "RelativeDocumentMoniker": "MyAvaloniaApp\\ViewModels\\RegisterViewModel.cs",
+              "ToolTip": "X:\\4KURS\\ProgramModuli\\MyAvaloniaApp\\MyAvaloniaApp\\ViewModels\\RegisterViewModel.cs",
+              "RelativeToolTip": "MyAvaloniaApp\\ViewModels\\RegisterViewModel.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAACUAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T10:50:58.42Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "RegisterView.axaml",
+              "DocumentMoniker": "X:\\4KURS\\ProgramModuli\\MyAvaloniaApp\\MyAvaloniaApp\\Views\\RegisterView.axaml",
+              "RelativeDocumentMoniker": "MyAvaloniaApp\\Views\\RegisterView.axaml",
+              "ToolTip": "X:\\4KURS\\ProgramModuli\\MyAvaloniaApp\\MyAvaloniaApp\\Views\\RegisterView.axaml",
+              "RelativeToolTip": "MyAvaloniaApp\\Views\\RegisterView.axaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-25T10:47:31.374Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "RegisterView.axaml.cs",
+              "DocumentMoniker": "X:\\4KURS\\ProgramModuli\\MyAvaloniaApp\\MyAvaloniaApp\\Views\\RegisterView.axaml.cs",
+              "RelativeDocumentMoniker": "MyAvaloniaApp\\Views\\RegisterView.axaml.cs",
+              "ToolTip": "X:\\4KURS\\ProgramModuli\\MyAvaloniaApp\\MyAvaloniaApp\\Views\\RegisterView.axaml.cs",
+              "RelativeToolTip": "MyAvaloniaApp\\Views\\RegisterView.axaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T10:47:31.051Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Artist.cs",
+              "DocumentMoniker": "X:\\4KURS\\ProgramModuli\\MyAvaloniaApp\\MyAvaloniaApp\\Models\\Artist.cs",
+              "RelativeDocumentMoniker": "MyAvaloniaApp\\Models\\Artist.cs",
+              "ToolTip": "X:\\4KURS\\ProgramModuli\\MyAvaloniaApp\\MyAvaloniaApp\\Models\\Artist.cs",
+              "RelativeToolTip": "MyAvaloniaApp\\Models\\Artist.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T10:43:06.288Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "ListControl.axaml",
+              "DocumentMoniker": "X:\\4KURS\\ProgramModuli\\MyAvaloniaApp\\MyAvaloniaApp\\CustomControl\\ListControl.axaml",
+              "RelativeDocumentMoniker": "MyAvaloniaApp\\CustomControl\\ListControl.axaml",
+              "ToolTip": "X:\\4KURS\\ProgramModuli\\MyAvaloniaApp\\MyAvaloniaApp\\CustomControl\\ListControl.axaml",
+              "RelativeToolTip": "MyAvaloniaApp\\CustomControl\\ListControl.axaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-14T12:52:07.868Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "ListControl.axaml.cs",
+              "DocumentMoniker": "X:\\4KURS\\ProgramModuli\\MyAvaloniaApp\\MyAvaloniaApp\\CustomControl\\ListControl.axaml.cs",
+              "RelativeDocumentMoniker": "MyAvaloniaApp\\CustomControl\\ListControl.axaml.cs",
+              "ToolTip": "X:\\4KURS\\ProgramModuli\\MyAvaloniaApp\\MyAvaloniaApp\\CustomControl\\ListControl.axaml.cs",
+              "RelativeToolTip": "MyAvaloniaApp\\CustomControl\\ListControl.axaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T12:52:06.981Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "AuthView.axaml",
+              "DocumentMoniker": "X:\\4KURS\\ProgramModuli\\MyAvaloniaApp\\MyAvaloniaApp\\Views\\AuthView.axaml",
+              "RelativeDocumentMoniker": "MyAvaloniaApp\\Views\\AuthView.axaml",
+              "ToolTip": "X:\\4KURS\\ProgramModuli\\MyAvaloniaApp\\MyAvaloniaApp\\Views\\AuthView.axaml",
+              "RelativeToolTip": "MyAvaloniaApp\\Views\\AuthView.axaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-30T08:56:53.024Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ArtistViewModel.cs",
+              "DocumentMoniker": "X:\\4KURS\\ProgramModuli\\MyAvaloniaApp\\MyAvaloniaApp\\ViewModels\\ArtistViewModel.cs",
+              "RelativeDocumentMoniker": "MyAvaloniaApp\\ViewModels\\ArtistViewModel.cs",
+              "ToolTip": "X:\\4KURS\\ProgramModuli\\MyAvaloniaApp\\MyAvaloniaApp\\ViewModels\\ArtistViewModel.cs",
+              "RelativeToolTip": "MyAvaloniaApp\\ViewModels\\ArtistViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T12:50:44.582Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "KarmanovContext.cs",
+              "DocumentMoniker": "X:\\4KURS\\ProgramModuli\\MyAvaloniaApp\\MyAvaloniaApp\\Models\\KarmanovContext.cs",
+              "RelativeDocumentMoniker": "MyAvaloniaApp\\Models\\KarmanovContext.cs",
+              "ToolTip": "X:\\4KURS\\ProgramModuli\\MyAvaloniaApp\\MyAvaloniaApp\\Models\\KarmanovContext.cs",
+              "RelativeToolTip": "MyAvaloniaApp\\Models\\KarmanovContext.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAtwDAAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T11:27:08.02Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainScreenViewModel.cs",
+              "DocumentMoniker": "X:\\4KURS\\ProgramModuli\\MyAvaloniaApp\\MyAvaloniaApp\\ViewModels\\MainScreenViewModel.cs",
+              "RelativeDocumentMoniker": "MyAvaloniaApp\\ViewModels\\MainScreenViewModel.cs",
+              "ToolTip": "X:\\4KURS\\ProgramModuli\\MyAvaloniaApp\\MyAvaloniaApp\\ViewModels\\MainScreenViewModel.cs",
+              "RelativeToolTip": "MyAvaloniaApp\\ViewModels\\MainScreenViewModel.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAgwDcAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-09T07:44:09.525Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "CustomerContactInfo.cs",
+              "DocumentMoniker": "X:\\4KURS\\ProgramModuli\\MyAvaloniaApp\\MyAvaloniaApp\\Models\\CustomerContactInfo.cs",
+              "RelativeDocumentMoniker": "MyAvaloniaApp\\Models\\CustomerContactInfo.cs",
+              "ToolTip": "X:\\4KURS\\ProgramModuli\\MyAvaloniaApp\\MyAvaloniaApp\\Models\\CustomerContactInfo.cs",
+              "RelativeToolTip": "MyAvaloniaApp\\Models\\CustomerContactInfo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T11:49:15.786Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ArtistView.axaml.cs",
+              "DocumentMoniker": "X:\\4KURS\\ProgramModuli\\MyAvaloniaApp\\MyAvaloniaApp\\Views\\ArtistView.axaml.cs",
+              "RelativeDocumentMoniker": "MyAvaloniaApp\\Views\\ArtistView.axaml.cs",
+              "ToolTip": "X:\\4KURS\\ProgramModuli\\MyAvaloniaApp\\MyAvaloniaApp\\Views\\ArtistView.axaml.cs",
+              "RelativeToolTip": "MyAvaloniaApp\\Views\\ArtistView.axaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T12:51:54.275Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ArtistView.axaml",
+              "DocumentMoniker": "X:\\4KURS\\ProgramModuli\\MyAvaloniaApp\\MyAvaloniaApp\\Views\\ArtistView.axaml",
+              "RelativeDocumentMoniker": "MyAvaloniaApp\\Views\\ArtistView.axaml",
+              "ToolTip": "X:\\4KURS\\ProgramModuli\\MyAvaloniaApp\\MyAvaloniaApp\\Views\\ArtistView.axaml",
+              "RelativeToolTip": "MyAvaloniaApp\\Views\\ArtistView.axaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-28T12:51:54.601Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Customer.cs",
+              "DocumentMoniker": "X:\\4KURS\\ProgramModuli\\MyAvaloniaApp\\MyAvaloniaApp\\Models\\Customer.cs",
+              "RelativeDocumentMoniker": "MyAvaloniaApp\\Models\\Customer.cs",
+              "ToolTip": "X:\\4KURS\\ProgramModuli\\MyAvaloniaApp\\MyAvaloniaApp\\Models\\Customer.cs",
+              "RelativeToolTip": "MyAvaloniaApp\\Models\\Customer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwBkAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-09T09:57:07.888Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "App.axaml",
+              "DocumentMoniker": "X:\\4KURS\\ProgramModuli\\MyAvaloniaApp\\MyAvaloniaApp\\App.axaml",
+              "RelativeDocumentMoniker": "MyAvaloniaApp\\App.axaml",
+              "ToolTip": "X:\\4KURS\\ProgramModuli\\MyAvaloniaApp\\MyAvaloniaApp\\App.axaml",
+              "RelativeToolTip": "MyAvaloniaApp\\App.axaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-09T08:08:14.829Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "ViewModelBase.cs",
+              "DocumentMoniker": "X:\\4KURS\\ProgramModuli\\MyAvaloniaApp\\MyAvaloniaApp\\ViewModels\\ViewModelBase.cs",
+              "RelativeDocumentMoniker": "MyAvaloniaApp\\ViewModels\\ViewModelBase.cs",
+              "ToolTip": "X:\\4KURS\\ProgramModuli\\MyAvaloniaApp\\MyAvaloniaApp\\ViewModels\\ViewModelBase.cs",
+              "RelativeToolTip": "MyAvaloniaApp\\ViewModels\\ViewModelBase.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-09T08:05:07.506Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Program.cs",
+              "DocumentMoniker": "X:\\4KURS\\ProgramModuli\\MyAvaloniaApp\\MyAvaloniaApp\\Program.cs",
+              "RelativeDocumentMoniker": "MyAvaloniaApp\\Program.cs",
+              "ToolTip": "X:\\4KURS\\ProgramModuli\\MyAvaloniaApp\\MyAvaloniaApp\\Program.cs",
+              "RelativeToolTip": "MyAvaloniaApp\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-09T07:59:12.791Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "ViewLocator.cs",
+              "DocumentMoniker": "X:\\4KURS\\ProgramModuli\\MyAvaloniaApp\\MyAvaloniaApp\\ViewLocator.cs",
+              "RelativeDocumentMoniker": "MyAvaloniaApp\\ViewLocator.cs",
+              "ToolTip": "X:\\4KURS\\ProgramModuli\\MyAvaloniaApp\\MyAvaloniaApp\\ViewLocator.cs",
+              "RelativeToolTip": "MyAvaloniaApp\\ViewLocator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-09T07:59:13.158Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AuthViewModel.cs",
+              "DocumentMoniker": "X:\\4KURS\\ProgramModuli\\MyAvaloniaApp\\MyAvaloniaApp\\ViewModels\\AuthViewModel.cs",
+              "RelativeDocumentMoniker": "MyAvaloniaApp\\ViewModels\\AuthViewModel.cs",
+              "ToolTip": "X:\\4KURS\\ProgramModuli\\MyAvaloniaApp\\MyAvaloniaApp\\ViewModels\\AuthViewModel.cs",
+              "RelativeToolTip": "MyAvaloniaApp\\ViewModels\\AuthViewModel.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAxwAcAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-09T07:43:35.036Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainScreenView.axaml",
+              "DocumentMoniker": "X:\\4KURS\\ProgramModuli\\MyAvaloniaApp\\MyAvaloniaApp\\Views\\MainScreenView.axaml",
+              "RelativeDocumentMoniker": "MyAvaloniaApp\\Views\\MainScreenView.axaml",
+              "ToolTip": "X:\\4KURS\\ProgramModuli\\MyAvaloniaApp\\MyAvaloniaApp\\Views\\MainScreenView.axaml",
+              "RelativeToolTip": "MyAvaloniaApp\\Views\\MainScreenView.axaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-02T09:07:08.951Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "MainScreenView.axaml.cs",
+              "DocumentMoniker": "X:\\4KURS\\ProgramModuli\\MyAvaloniaApp\\MyAvaloniaApp\\Views\\MainScreenView.axaml.cs",
+              "RelativeDocumentMoniker": "MyAvaloniaApp\\Views\\MainScreenView.axaml.cs",
+              "ToolTip": "X:\\4KURS\\ProgramModuli\\MyAvaloniaApp\\MyAvaloniaApp\\Views\\MainScreenView.axaml.cs",
+              "RelativeToolTip": "MyAvaloniaApp\\Views\\MainScreenView.axaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T09:07:08.514Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AuthView.axaml",
+              "DocumentMoniker": "X:\\4KURS\\ProgramModuli\\MyAvaloniaApp\\MyAvaloniaApp\\Views\\AuthView.axaml",
+              "RelativeDocumentMoniker": "MyAvaloniaApp\\Views\\AuthView.axaml",
+              "ToolTip": "X:\\4KURS\\ProgramModuli\\MyAvaloniaApp\\MyAvaloniaApp\\Views\\AuthView.axaml",
+              "RelativeToolTip": "MyAvaloniaApp\\Views\\AuthView.axaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-02T09:01:27.047Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "MainWindow.axaml",
+              "DocumentMoniker": "X:\\4KURS\\ProgramModuli\\MyAvaloniaApp\\MyAvaloniaApp\\Views\\MainWindow.axaml",
+              "RelativeDocumentMoniker": "MyAvaloniaApp\\Views\\MainWindow.axaml",
+              "ToolTip": "X:\\4KURS\\ProgramModuli\\MyAvaloniaApp\\MyAvaloniaApp\\Views\\MainWindow.axaml",
+              "RelativeToolTip": "MyAvaloniaApp\\Views\\MainWindow.axaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-02T08:59:59.876Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "MainWindowViewModel.cs",
+              "DocumentMoniker": "X:\\4KURS\\ProgramModuli\\MyAvaloniaApp\\MyAvaloniaApp\\ViewModels\\MainWindowViewModel.cs",
+              "RelativeDocumentMoniker": "MyAvaloniaApp\\ViewModels\\MainWindowViewModel.cs",
+              "ToolTip": "X:\\4KURS\\ProgramModuli\\MyAvaloniaApp\\MyAvaloniaApp\\ViewModels\\MainWindowViewModel.cs",
+              "RelativeToolTip": "MyAvaloniaApp\\ViewModels\\MainWindowViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T08:59:57.089Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
