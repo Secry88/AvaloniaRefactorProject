@@ -33,8 +33,8 @@ psql --version
 1. Клонируйте репозиторий на ваш компьютер
 
 ```
-git clone https://github.com/Secry/MyAvaloniaApp.git
-cd MyAvaloniaApp
+git clone https://gitlab.ngknn.ru/Secry/avaloniaapp
+cd AvaloniaApp
 ```
 
 2. Восстановите зависимости проекта
@@ -100,5 +100,5 @@ dotnet restore
 
 ## Авторы
 
-* **Secry (Артём)** - *Initial work* - [Secry](https://github.com/Secry)
+* **Secry (Артём)** - *Initial work* - [Secry](https://gitlab.ngknn.ru/Secry/)
 
